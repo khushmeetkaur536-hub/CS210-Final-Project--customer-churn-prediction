@@ -4,14 +4,15 @@ import pandas as pd
 from src.db.load_data import connect
 from src.config import processed
 
-connect = connect()
+conn = conn()
 
-cursor = connect.cursor()
+cursor = conn.cursor()
 
 names = ["business", "customer"]
 
 for name in names:
-    df = pd.read_csv(os.path.join(data, files[name]))
+    df = pd.read_csv(os.path.join(processed, f"{name}_clean.csv"),
+        dtype={"customer_id": str})
 
     expected_len = len(df)
 
@@ -29,8 +30,7 @@ for name in names:
                 COUNT(DISTINCT customer_id)
             FROM {table}
         """)
-        total_count = cursor.fetchone()
-        unique_count = cursor.fetchone()
+        total_count, unique_count = cursor.fetchone()
 
         print(table)
         print("Total records:", total_count)
@@ -39,7 +39,17 @@ for name in names:
         assert total_count == expected_len
         assert unique_count == expected_len
 
+        cursor.execute(f"""
+        SELECT customer_id, churn
+        FROM {name}_outcomes
+    """)
+
+    database_outcomes = dict(cursor.fetchall())
+    csv_outcomes = dict(zip(df["customer_id"], df["churn"]))
+
+    assert database_outcomes == csv_outcomes
+    
 cursor.close()
-connect.close()
+conn.close()
 
 print("All quality checks passed")

@@ -1,3 +1,4 @@
+import os
 import pandas as pd
 import numpy as np
 
@@ -85,7 +86,7 @@ def preprocess(train_features, test_features):
         test_cat = encoder.transform(
             test_features[categorical]
         )
-    train_data = np.concatenate(
+        train_data = np.concatenate(
             [train_num, train_cat],
             axis=1
         )
@@ -220,7 +221,7 @@ def train_models(model, model_name):
     for dataset in ["business", "customer"]:
 
         data = pd.read_csv(
-            processed / f"{dataset}_model.csv",
+            os.path.join(processed, f"{dataset}_model.csv"),
             dtype={"customer_id": str}
         )
 
@@ -320,11 +321,10 @@ def train_models(model, model_name):
             )
 
             prediction_data.to_csv(
-                result / "predictions" / f"{filename}.csv",
+                os.path.join(result, "predictions", f"{filename}.csv"),
                 index=False
             )
 
-            # Save feature importance
             if hasattr(fitted_model, "feature_importances_"):
 
                 importance = pd.DataFrame({
@@ -340,8 +340,7 @@ def train_models(model, model_name):
                 )
 
                 importance.to_csv(
-                    result / "metrics"
-                    / f"{filename}_importance.csv",
+                    os.path.join(result, "metrics", f"{filename}_importance.csv"),
                     index=False
                 )
 
@@ -352,16 +351,13 @@ def train_models(model, model_name):
                 "AUC:",
                 round(metrics["roc_auc"], 4)
             )
-
-    # Save evaluation results
+    
     pd.DataFrame(results).to_csv(
-        result / "metrics"
-        / f"{model_name}_metrics.csv",
+        os.path.join(result, "metrics", f"{model_name}_metrics.csv"),
         index=False
     )
 
     pd.DataFrame(cv_results).to_csv(
-        result / "metrics"
-        / f"{model_name}_cv.csv",
+        os.path.join(result, "metrics", f"{model_name}_cv.csv"),
         index=False
     )
