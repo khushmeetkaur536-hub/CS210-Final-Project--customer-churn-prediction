@@ -1,8 +1,8 @@
 pandas
 numpy
 matplotlib
-seaborn
+seaborn>=0.13.2
 psycopg2-binary
-scikit-learn
+scikit-learn>=1.2
 scipy
 statsmodels
