@@ -189,7 +189,6 @@ def cross_validation(model, features, target):
         train_target = target.iloc[train_index]
         val_target = target.iloc[val_index]
 
-        # Preprocess each fold independently
         train_features, val_features, names = preprocess(
             train_features,
             val_features
@@ -230,7 +229,6 @@ def train_models(model, model_name):
 
         target = data["churn"].astype(int)
 
-        # Consistent 70/30 train-test split
         train_idx, test_idx = train_test_split(
             np.arange(len(data)),
             test_size=0.30,
@@ -250,7 +248,6 @@ def train_models(model, model_name):
             train_target = target.iloc[train_idx]
             test_target = target.iloc[test_idx]
 
-            # Cross-validation on training data
             scores = cross_validation(
                 model,
                 train_features,
@@ -267,13 +264,11 @@ def train_models(model, model_name):
                     "roc_auc": scores[i]
                 })
 
-            # Preprocess training and testing data
             train_features, test_features, feature_names = preprocess(
                 train_features,
                 test_features
             )
 
-            # Train a fresh model
             fitted_model = clone(model)
 
             fitted_model.fit(train_features, train_target)
@@ -284,7 +279,6 @@ def train_models(model, model_name):
                 test_features
             )[:, 1]
 
-            # Evaluate model performance
             metrics = evaluate_model(
                 test_target,
                 predictions,
@@ -304,7 +298,6 @@ def train_models(model, model_name):
 
             results.append(metrics)
 
-            # Save test predictions
             prediction_data = pd.DataFrame({
                 "customer_id":
                     data["customer_id"].iloc[test_idx].values,

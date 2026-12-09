@@ -101,15 +101,11 @@ if __name__ == "__main__":
     load_dataset(cursor, "business")
     load_dataset(cursor, "customer")
 
-    cursor.execute(
-        (root
-     / "sql/views.sql").read_text()
-    )
+    with open(os.path.join(root, "sql", "views.sql")) as f:
+        cursor.execute(f.read())
 
-    cursor.execute(
-        (root
-     / "sql/indexes.sql").read_text()
-    )
+    with open(os.path.join(root, "sql", "indexes.sql")) as f:
+        cursor.execute(f.read())
 
     conn.commit()
 
