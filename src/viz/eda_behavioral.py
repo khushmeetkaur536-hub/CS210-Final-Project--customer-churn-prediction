@@ -46,7 +46,7 @@ columns = [
 ]
 for col in columns:
 
-    sns.boxplot(data=df, x="churn", y=colcolor="steelblue")
+    sns.boxplot(data=df, x="churn", y=col, color="steelblue")
     plt.title(f"{col} vs. Churn")
     plt.tight_layout()
 
