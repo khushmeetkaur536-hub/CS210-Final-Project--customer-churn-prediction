@@ -5,7 +5,6 @@ import psycopg2
 from src.config import root, processed
 from src.config import static_columns_master, behavioral_columns_master
 
-
 def connect():
 
     return psycopg2.connect(
@@ -14,7 +13,6 @@ def connect():
             "dbname=churn_project"
         )
     )
-
 
 def insert_data(cursor, table, df):
 
@@ -36,7 +34,6 @@ def insert_data(cursor, table, df):
         query,
         df.values.tolist()
     )
-
 
 def load_dataset(cursor, name):
 
@@ -89,7 +86,6 @@ def load_dataset(cursor, name):
 
     print(f"Loaded {name}: {len(df)} customers")
 
-
 if __name__ == "__main__":
 
     conn = connect()
@@ -101,15 +97,11 @@ if __name__ == "__main__":
     load_dataset(cursor, "business")
     load_dataset(cursor, "customer")
 
-    cursor.execute(
-        (root
-     / "sql/views.sql").read_text()
-    )
+    with open(os.path.join(root, "sql", "views.sql")) as f:
+        cursor.execute(f.read())
 
-    cursor.execute(
-        (root
-     / "sql/indexes.sql").read_text()
-    )
+    with open(os.path.join(root, "sql", "indexes.sql")) as f:
+        cursor.execute(f.read())
 
     conn.commit()
 

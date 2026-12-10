@@ -4,7 +4,7 @@ import pandas as pd
 from src.db.load_data import connect
 from src.config import processed
 
-conn = conn()
+conn = connect()
 
 cursor = conn.cursor()
 
@@ -48,7 +48,7 @@ for name in names:
     csv_outcomes = dict(zip(df["customer_id"], df["churn"]))
 
     assert database_outcomes == csv_outcomes
-    
+
 cursor.close()
 conn.close()
 

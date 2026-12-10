@@ -13,7 +13,7 @@ df.describe(include="all").to_csv(
     os.path.join(result, "metrics", "business_summary.csv")
 )
 
-sns.countplot(data=df, x="churn")
+sns.countplot(data=df, x="churn", color="steelblue")
 plt.title("Business Customer Churn Distribution")
 plt.xlabel("Churn")
 plt.ylabel("Number of Customers")
@@ -46,7 +46,7 @@ columns = [
 ]
 for col in columns:
 
-    sns.boxplot(data=df, x="churn", y=col)
+    sns.boxplot(data=df, x="churn", y=col, color="steelblue")
     plt.title(f"{col} vs. Churn")
     plt.tight_layout()
 
@@ -63,6 +63,16 @@ plt.ylabel("Churn Rate")
 plt.xticks(rotation=0)
 plt.tight_layout()
 plt.savefig(os.path.join(result, "figures/business_contract.png"))
+plt.close()
+
+segment_churn = df.groupby("customer_segment")["churn"].mean()
+
+segment_churn.plot(kind="bar")
+plt.title("Churn Rate by Customer Segment")
+plt.ylabel("Churn Rate")
+plt.xticks(rotation=0)
+plt.tight_layout()
+plt.savefig(os.path.join(result, "figures", "business_segment.png"))
 plt.close()
 
 final_mean = df.groupby("churn")[columns].mean()

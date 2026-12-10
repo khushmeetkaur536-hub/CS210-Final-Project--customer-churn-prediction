@@ -12,7 +12,7 @@ from src.models.model_utils import get_feature_sets, preprocess, evaluate_model
 
 
 def main():
-data = pd.read_csv(os.path.join(processed, 'customer_model.csv'), dtype={'customer_id': str})
+    data = pd.read_csv(os.path.join(processed, 'customer_model.csv'), dtype={'customer_id': str})
 data = data.sort_values('customer_id').reset_index(drop=True)
 target = data['churn'].astype(int)
 train, test = train_test_split(np.arange(len(data)), test_size=0.30, random_state=42, stratify=target)
@@ -25,10 +25,10 @@ models = {'lr': LogisticRegression(max_iter=1000, class_weight='balanced', rando
 class_weight='balanced', random_state=42, n_jobs=2)}
 rows = []
 for scenario, removed in scenarios.items():
-features = data[[c for c in columns if c not in removed]]
+    features = data[[c for c in columns if c not in removed]]
 x_train, x_test, _ = preprocess(features.iloc[train], features.iloc[test])
 for name, model in models.items():
-fitted = clone(model).fit(x_train, target.iloc[train])
+    fitted = clone(model).fit(x_train, target.iloc[train])
 metrics = evaluate_model(target.iloc[test], fitted.predict(x_test), fitted.predict_proba(x_test)[:, 1])
 rows.append({'dataset': 'customer', 'scenario': scenario, 'model': name, **metrics})
 print(scenario, name, 'AUC:', round(metrics['roc_auc'], 4), flush=True)
@@ -45,7 +45,7 @@ ax.figure.savefig(os.path.join(result, 'figures', 'sensitivity_analysis.png'), d
 plt.close(ax.figure)
 rates = []
 for feature in ['payment_delay', 'support_calls']:
-grouped = data.groupby(feature)['churn'].agg(['size', 'mean']).reset_index()
+    grouped = data.groupby(feature)['churn'].agg(['size', 'mean']).reset_index()
 grouped.columns = ['value', 'count', 'churn_rate']
 grouped.insert(0, 'feature', feature)
 rates.append(grouped)
@@ -60,4 +60,4 @@ pd.concat(rates).to_csv(os.path.join(result, 'metrics', 'sensitivity_thresholds.
 
 
 if __name__ == '__main__':
-main()
+    main()
