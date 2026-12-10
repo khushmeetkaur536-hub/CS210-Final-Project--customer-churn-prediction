@@ -1,0 +1,232 @@
+|--- csat_score <= -1.00
+|   |--- monthly_logins <= -1.55
+|   |   |--- avg_session_time <= -0.69
+|   |   |   |--- class: 1
+|   |   |--- avg_session_time >  -0.69
+|   |   |   |--- age <= -0.33
+|   |   |   |   |--- class: 1
+|   |   |   |--- age >  -0.33
+|   |   |   |   |--- contract_type_Yearly <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- contract_type_Yearly >  0.50
+|   |   |   |   |   |--- class: 1
+|   |--- monthly_logins >  -1.55
+|   |   |--- tenure_months <= -1.45
+|   |   |   |--- avg_session_time <= -1.01
+|   |   |   |   |--- class: 0
+|   |   |   |--- avg_session_time >  -1.01
+|   |   |   |   |--- usage_growth_rate <= 0.76
+|   |   |   |   |   |--- support_tickets <= 0.26
+|   |   |   |   |   |   |--- signup_channel_Web <= 0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- signup_channel_Web >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- support_tickets >  0.26
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- usage_growth_rate >  0.76
+|   |   |   |   |   |--- class: 1
+|   |   |--- tenure_months >  -1.45
+|   |   |   |--- nps_score <= -0.32
+|   |   |   |   |--- total_revenue <= -0.31
+|   |   |   |   |   |--- total_revenue <= -0.68
+|   |   |   |   |   |   |--- signup_channel_Web <= 0.50
+|   |   |   |   |   |   |   |--- total_revenue <= -0.80
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- total_revenue >  -0.80
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- signup_channel_Web >  0.50
+|   |   |   |   |   |   |   |--- weekly_active_days <= -0.86
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- weekly_active_days >  -0.86
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- total_revenue >  -0.68
+|   |   |   |   |   |   |--- total_revenue <= -0.36
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- total_revenue >  -0.36
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- total_revenue >  -0.31
+|   |   |   |   |   |--- last_login_days_ago <= 1.63
+|   |   |   |   |   |   |--- monthly_logins <= 0.49
+|   |   |   |   |   |   |   |--- avg_session_time <= -0.22
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- avg_session_time >  -0.22
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- monthly_logins >  0.49
+|   |   |   |   |   |   |   |--- usage_growth_rate <= -0.64
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- usage_growth_rate >  -0.64
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- last_login_days_ago >  1.63
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- nps_score >  -0.32
+|   |   |   |   |--- age <= 0.28
+|   |   |   |   |   |--- total_revenue <= 2.59
+|   |   |   |   |   |   |--- payment_failures <= 1.41
+|   |   |   |   |   |   |   |--- tickets_per_login <= 1.17
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tickets_per_login >  1.17
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- payment_failures >  1.41
+|   |   |   |   |   |   |   |--- usage_growth_rate <= -0.44
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- usage_growth_rate >  -0.44
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- total_revenue >  2.59
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- age >  0.28
+|   |   |   |   |   |--- nps_score <= 1.73
+|   |   |   |   |   |   |--- usage_growth_rate <= -0.37
+|   |   |   |   |   |   |   |--- total_revenue <= -0.28
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- total_revenue >  -0.28
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- usage_growth_rate >  -0.37
+|   |   |   |   |   |   |   |--- avg_session_time <= 0.26
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- avg_session_time >  0.26
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- nps_score >  1.73
+|   |   |   |   |   |   |--- class: 1
+|--- csat_score >  -1.00
+|   |--- tenure_months <= -1.45
+|   |   |--- monthly_logins <= 2.02
+|   |   |   |--- avg_session_time <= -1.81
+|   |   |   |   |--- age <= 0.15
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- age >  0.15
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- avg_session_time >  -1.81
+|   |   |   |   |--- total_revenue <= -0.67
+|   |   |   |   |   |--- revenue_per_month <= -0.42
+|   |   |   |   |   |   |--- tickets_per_login <= -0.24
+|   |   |   |   |   |   |   |--- monthly_fee <= -0.84
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- monthly_fee >  -0.84
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tickets_per_login >  -0.24
+|   |   |   |   |   |   |   |--- escalations <= 0.39
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- escalations >  0.39
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- revenue_per_month >  -0.42
+|   |   |   |   |   |   |--- monthly_logins <= -1.55
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- monthly_logins >  -1.55
+|   |   |   |   |   |   |   |--- avg_session_time <= 0.06
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- avg_session_time >  0.06
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- total_revenue >  -0.67
+|   |   |   |   |   |--- class: 0
+|   |   |--- monthly_logins >  2.02
+|   |   |   |--- class: 0
+|   |--- tenure_months >  -1.45
+|   |   |--- payment_failures <= 1.41
+|   |   |   |--- monthly_logins <= -1.55
+|   |   |   |   |--- avg_session_time <= -0.86
+|   |   |   |   |   |--- csat_score <= 0.02
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- csat_score >  0.02
+|   |   |   |   |   |   |--- customer_segment_Individual <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- customer_segment_Individual >  0.50
+|   |   |   |   |   |   |   |--- usage_growth_rate <= 0.09
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- usage_growth_rate >  0.09
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- avg_session_time >  -0.86
+|   |   |   |   |   |--- age <= -0.45
+|   |   |   |   |   |   |--- age <= -1.55
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- age >  -1.55
+|   |   |   |   |   |   |   |--- contract_type_Monthly <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- contract_type_Monthly >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age >  -0.45
+|   |   |   |   |   |   |--- total_revenue <= 1.94
+|   |   |   |   |   |   |   |--- age <= 1.61
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- age >  1.61
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- total_revenue >  1.94
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- monthly_logins >  -1.55
+|   |   |   |   |--- last_login_days_ago <= 2.14
+|   |   |   |   |   |--- contract_type_Monthly <= 0.50
+|   |   |   |   |   |   |--- monthly_logins <= -0.64
+|   |   |   |   |   |   |   |--- monthly_logins <= -0.74
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- monthly_logins >  -0.74
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- monthly_logins >  -0.64
+|   |   |   |   |   |   |   |--- nps_score <= -2.25
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- nps_score >  -2.25
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- contract_type_Monthly >  0.50
+|   |   |   |   |   |   |--- total_revenue <= 3.60
+|   |   |   |   |   |   |   |--- usage_growth_rate <= 1.16
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- usage_growth_rate >  1.16
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- total_revenue >  3.60
+|   |   |   |   |   |   |   |--- nps_score <= 0.01
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- nps_score >  0.01
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- last_login_days_ago >  2.14
+|   |   |   |   |   |--- customer_segment_SME <= 0.50
+|   |   |   |   |   |   |--- age <= 0.15
+|   |   |   |   |   |   |   |--- revenue_per_month <= 0.21
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- revenue_per_month >  0.21
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age >  0.15
+|   |   |   |   |   |   |   |--- weekly_active_days <= -0.86
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- weekly_active_days >  -0.86
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- customer_segment_SME >  0.50
+|   |   |   |   |   |   |--- tenure_months <= 0.69
+|   |   |   |   |   |   |   |--- tickets_per_login <= -0.17
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tickets_per_login >  -0.17
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tenure_months >  0.69
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- payment_failures >  1.41
+|   |   |   |--- avg_session_time <= 1.96
+|   |   |   |   |--- avg_session_time <= -0.42
+|   |   |   |   |   |--- tickets_per_login <= -0.02
+|   |   |   |   |   |   |--- signup_channel_Mobile <= 0.50
+|   |   |   |   |   |   |   |--- avg_session_time <= -1.28
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- avg_session_time >  -1.28
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- signup_channel_Mobile >  0.50
+|   |   |   |   |   |   |   |--- avg_session_time <= -0.90
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- avg_session_time >  -0.90
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tickets_per_login >  -0.02
+|   |   |   |   |   |   |--- tickets_per_login <= 0.22
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tickets_per_login >  0.22
+|   |   |   |   |   |   |   |--- last_login_days_ago <= -0.31
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- last_login_days_ago >  -0.31
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- avg_session_time >  -0.42
+|   |   |   |   |   |--- nps_score <= 1.50
+|   |   |   |   |   |   |--- usage_growth_rate <= -1.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- usage_growth_rate >  -1.50
+|   |   |   |   |   |   |   |--- avg_session_time <= 0.14
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- avg_session_time >  0.14
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- nps_score >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- avg_session_time >  1.96
+|   |   |   |   |--- class: 0

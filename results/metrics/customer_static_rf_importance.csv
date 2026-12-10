@@ -1,0 +1,12 @@
+feature,importance
+tenure,0.39584076807809665
+total_spend,0.24767249833005672
+age,0.14683602395144807
+gender_Female,0.06978122797644194
+gender_Male,0.05678882124580036
+contract_length_Monthly,0.030698827955163863
+contract_length_Quarterly,0.017108557562271934
+contract_length_Annual,0.014494620916871278
+subscription_type_Basic,0.00701167394338241
+subscription_type_Premium,0.007004341156698719
+subscription_type_Standard,0.00676263888376806

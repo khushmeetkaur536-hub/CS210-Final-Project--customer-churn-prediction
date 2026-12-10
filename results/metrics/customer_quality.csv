@@ -1,0 +1,13 @@
+,missing_before,missing_after
+customer_id,0,0
+age,0,0
+gender,0,0
+tenure,0,0
+usage_frequency,0,0
+support_calls,0,0
+payment_delay,0,0
+subscription_type,0,0
+contract_length,0,0
+total_spend,0,0
+last_interaction,0,0
+churn,0,0

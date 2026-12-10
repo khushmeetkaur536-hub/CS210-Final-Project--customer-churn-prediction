@@ -1,0 +1,259 @@
+|--- payment_delay <= -0.18
+|   |--- usage_frequency <= -1.10
+|   |   |--- age <= 0.61
+|   |   |   |--- usage_frequency <= -1.44
+|   |   |   |   |--- contract_length_Annual <= 0.50
+|   |   |   |   |   |--- tenure <= -1.55
+|   |   |   |   |   |   |--- subscription_type_Basic <= 0.50
+|   |   |   |   |   |   |   |--- last_interaction <= -0.93
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- last_interaction >  -0.93
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- subscription_type_Basic >  0.50
+|   |   |   |   |   |   |   |--- gender_Male <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- gender_Male >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tenure >  -1.55
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- contract_length_Annual >  0.50
+|   |   |   |   |   |--- total_spend <= -0.91
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- total_spend >  -0.91
+|   |   |   |   |   |   |--- tenure <= -1.20
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tenure >  -1.20
+|   |   |   |   |   |   |   |--- subscription_type_Premium <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- subscription_type_Premium >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- usage_frequency >  -1.44
+|   |   |   |   |--- tenure <= -1.55
+|   |   |   |   |   |--- usage_frequency <= -1.32
+|   |   |   |   |   |   |--- subscription_type_Basic <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- subscription_type_Basic >  0.50
+|   |   |   |   |   |   |   |--- contract_length_Monthly <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- contract_length_Monthly >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- usage_frequency >  -1.32
+|   |   |   |   |   |   |--- last_interaction <= -0.69
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- last_interaction >  -0.69
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tenure >  -1.55
+|   |   |   |   |   |--- class: 0
+|   |   |--- age >  0.61
+|   |   |   |--- support_calls <= -0.61
+|   |   |   |   |--- contract_length_Annual <= 0.50
+|   |   |   |   |   |--- tenure <= -1.55
+|   |   |   |   |   |   |--- subscription_type_Basic <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- subscription_type_Basic >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tenure >  -1.55
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- contract_length_Annual >  0.50
+|   |   |   |   |   |--- usage_frequency <= -1.44
+|   |   |   |   |   |   |--- total_spend <= -0.69
+|   |   |   |   |   |   |   |--- spend_per_month <= -0.35
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- spend_per_month >  -0.35
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- total_spend >  -0.69
+|   |   |   |   |   |   |   |--- tenure <= -1.11
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tenure >  -1.11
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- usage_frequency >  -1.44
+|   |   |   |   |   |   |--- spend_per_month <= 0.46
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- spend_per_month >  0.46
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- support_calls >  -0.61
+|   |   |   |   |--- contract_length_Annual <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- contract_length_Annual >  0.50
+|   |   |   |   |   |--- class: 1
+|   |--- usage_frequency >  -1.10
+|   |   |--- payment_delay <= -1.88
+|   |   |   |--- class: 0
+|   |   |--- payment_delay >  -1.88
+|   |   |   |--- class: 0
+|--- payment_delay >  -0.18
+|   |--- support_calls <= -0.29
+|   |   |--- gender_Female <= 0.50
+|   |   |   |--- calls_per_usage <= -0.01
+|   |   |   |   |--- usage_frequency <= -1.44
+|   |   |   |   |   |--- contract_length_Annual <= 0.50
+|   |   |   |   |   |   |--- spend_per_month <= 0.21
+|   |   |   |   |   |   |   |--- total_spend <= -1.06
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- total_spend >  -1.06
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- spend_per_month >  0.21
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- contract_length_Annual >  0.50
+|   |   |   |   |   |   |--- total_spend <= -0.81
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- total_spend >  -0.81
+|   |   |   |   |   |   |   |--- spend_per_month <= -0.07
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- spend_per_month >  -0.07
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- usage_frequency >  -1.44
+|   |   |   |   |   |--- usage_frequency <= -1.32
+|   |   |   |   |   |   |--- tenure <= -1.61
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tenure >  -1.61
+|   |   |   |   |   |   |   |--- payment_delay <= 0.27
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- payment_delay >  0.27
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- usage_frequency >  -1.32
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- calls_per_usage >  -0.01
+|   |   |   |   |--- age <= 0.61
+|   |   |   |   |   |--- contract_length_Annual <= 0.50
+|   |   |   |   |   |   |--- spend_per_month <= 1.80
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- spend_per_month >  1.80
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- contract_length_Annual >  0.50
+|   |   |   |   |   |   |--- total_spend <= -0.90
+|   |   |   |   |   |   |   |--- calls_per_usage <= 0.34
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- calls_per_usage >  0.34
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- total_spend >  -0.90
+|   |   |   |   |   |   |   |--- tenure <= -1.11
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tenure >  -1.11
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- age >  0.61
+|   |   |   |   |   |--- support_calls <= -0.61
+|   |   |   |   |   |   |--- tenure <= -0.73
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tenure >  -0.73
+|   |   |   |   |   |   |   |--- calls_per_usage <= 0.71
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- calls_per_usage >  0.71
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- support_calls >  -0.61
+|   |   |   |   |   |   |--- spend_per_month <= -0.39
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- spend_per_month >  -0.39
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |--- gender_Female >  0.50
+|   |   |   |--- payment_delay <= 0.38
+|   |   |   |   |--- calls_per_usage <= -0.01
+|   |   |   |   |   |--- usage_frequency <= -1.44
+|   |   |   |   |   |   |--- spend_per_month <= 0.08
+|   |   |   |   |   |   |   |--- tenure <= 0.38
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tenure >  0.38
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- spend_per_month >  0.08
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- usage_frequency >  -1.44
+|   |   |   |   |   |   |--- usage_frequency <= -1.32
+|   |   |   |   |   |   |   |--- spend_per_month <= -0.06
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- spend_per_month >  -0.06
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- usage_frequency >  -1.32
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- calls_per_usage >  -0.01
+|   |   |   |   |   |--- age <= 0.83
+|   |   |   |   |   |   |--- contract_length_Annual <= 0.50
+|   |   |   |   |   |   |   |--- age <= 0.04
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- age >  0.04
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- contract_length_Annual >  0.50
+|   |   |   |   |   |   |   |--- total_spend <= -0.14
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- total_spend >  -0.14
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age >  0.83
+|   |   |   |   |   |   |--- support_calls <= -0.61
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- support_calls >  -0.61
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- payment_delay >  0.38
+|   |   |   |   |--- total_spend <= -0.14
+|   |   |   |   |   |--- total_spend <= -0.16
+|   |   |   |   |   |   |--- last_interaction <= -1.62
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- last_interaction >  -1.62
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- total_spend >  -0.16
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- total_spend >  -0.14
+|   |   |   |   |   |--- contract_length_Monthly <= 0.50
+|   |   |   |   |   |   |--- calls_per_usage <= -0.01
+|   |   |   |   |   |   |   |--- usage_frequency <= -1.32
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- usage_frequency >  -1.32
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- calls_per_usage >  -0.01
+|   |   |   |   |   |   |   |--- age <= 0.61
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- age >  0.61
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- contract_length_Monthly >  0.50
+|   |   |   |   |   |   |--- age <= -1.68
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- age >  -1.68
+|   |   |   |   |   |   |   |--- class: 1
+|   |--- support_calls >  -0.29
+|   |   |--- tenure <= -0.50
+|   |   |   |--- gender_Female <= 0.50
+|   |   |   |   |--- usage_frequency <= -1.10
+|   |   |   |   |   |--- age <= 0.61
+|   |   |   |   |   |   |--- tenure <= -1.55
+|   |   |   |   |   |   |   |--- usage_frequency <= -1.32
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- usage_frequency >  -1.32
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tenure >  -1.55
+|   |   |   |   |   |   |   |--- usage_frequency <= -1.44
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- usage_frequency >  -1.44
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age >  0.61
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- usage_frequency >  -1.10
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- gender_Female >  0.50
+|   |   |   |   |--- payment_delay <= 0.38
+|   |   |   |   |   |--- usage_frequency <= -1.10
+|   |   |   |   |   |   |--- age <= 0.61
+|   |   |   |   |   |   |   |--- tenure <= -1.20
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tenure >  -1.20
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age >  0.61
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- usage_frequency >  -1.10
+|   |   |   |   |   |   |--- subscription_type_Standard <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- subscription_type_Standard >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- payment_delay >  0.38
+|   |   |   |   |   |--- total_spend <= -0.15
+|   |   |   |   |   |   |--- subscription_type_Standard <= 0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- subscription_type_Standard >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- total_spend >  -0.15
+|   |   |   |   |   |   |--- contract_length_Monthly <= 0.50
+|   |   |   |   |   |   |   |--- usage_frequency <= -1.10
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- usage_frequency >  -1.10
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- contract_length_Monthly >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |--- tenure >  -0.50
+|   |   |   |--- class: 1

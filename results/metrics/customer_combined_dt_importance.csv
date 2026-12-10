@@ -1,0 +1,16 @@
+feature,importance
+payment_delay,0.43855014438788326
+support_calls,0.12638145685459973
+gender_Female,0.10435085932945867
+usage_frequency,0.10109238979488976
+tenure,0.0878997182801439
+contract_length_Monthly,0.053849120504349215
+age,0.048428787153277815
+total_spend,0.027216185918511448
+contract_length_Annual,0.009633542147301843
+subscription_type_Basic,0.002572315869419122
+last_interaction,2.547976016528965e-05
+subscription_type_Standard,3.747831580202057e-18
+gender_Male,8.943688998209443e-19
+subscription_type_Premium,0.0
+contract_length_Quarterly,0.0

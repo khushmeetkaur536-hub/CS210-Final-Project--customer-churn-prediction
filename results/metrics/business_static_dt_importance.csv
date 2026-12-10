@@ -1,0 +1,21 @@
+feature,importance
+tenure_months,0.4431573016974685
+age,0.22886434127431354
+total_revenue,0.1298737716292073
+monthly_fee,0.046037331454261435
+signup_channel_Web,0.023132087586771204
+gender_Female,0.018235769201414048
+contract_type_Monthly,0.01757619434360377
+contract_type_Quarterly,0.015429592116293075
+payment_method_PayPal,0.0137234631082124
+discount_applied_Yes,0.013274551034318679
+customer_segment_SME,0.01107538913160944
+customer_segment_Enterprise,0.010959268224961457
+discount_applied_No,0.010767162284670794
+signup_channel_Referral,0.007999149875156443
+customer_segment_Individual,0.00367219296699105
+payment_method_Bank Transfer,0.002819571972682938
+gender_Male,0.001875316889800524
+payment_method_Card,0.0015275452082633765
+signup_channel_Mobile,0.0
+contract_type_Yearly,0.0
