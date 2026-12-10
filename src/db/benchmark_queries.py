@@ -52,8 +52,8 @@ for name in ["business", "customer"]:
     """)
 
     legacy = {
-    "business": "ind3x_business_age",
-    "customer": "index_customer_age"
+        "business": "ind3x_business_age",
+        "customer": "index_customer_age"
     }
 
     cursor.execute(
@@ -159,9 +159,6 @@ print(
         ["dataset", "mode"]
     )["time_ms"].mean()
 )
-
-cursor.close()
-conn.close()
 
 cursor.close()
 conn.close()
