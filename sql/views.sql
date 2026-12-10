@@ -90,3 +90,7 @@ FROM customer_features
 GROUP BY
     subscription_type,
     contract_length;
+
+REFRESH MATERIALIZED VIEW business_segment_summary;
+
+REFRESH MATERIALIZED VIEW customer_segment_summary;
